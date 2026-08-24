@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+:root {
+  --bui-canvas: #fff4ed;
+  --bui-surface: #ffffff;
+  --bui-foreground: #351c17;
+  --bui-muted-foreground: #874545;
+  --bui-primary: #ff6d38;
+  --bui-secondary: #ffc7a8;
+  --bui-border: #3d2b29;
+  --bui-destructive: #e5484d;
+  --bui-input: #ffffff;
+  --bui-input-border: #874545;
+}
+
+.dark {
+  --bui-canvas: #1d1311;
+  --bui-surface: #351c17;
+  --bui-foreground: #fff4ed;
+  --bui-muted-foreground: #874545;
+  --bui-primary: #ff6d38;
+  --bui-secondary: #ffc7a8;
+  --bui-border: #3d2b29;
+  --bui-destructive: #e5484d;
+  --bui-input: hsla(0, 24%, 10%, 1);
+  --bui-input-border: #874545;
+}
